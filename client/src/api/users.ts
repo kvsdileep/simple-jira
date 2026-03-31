@@ -1,4 +1,4 @@
-import { User } from '../types'
+import type { User } from '../types'
 const BASE = '/api/users'
 export const fetchUsers = (): Promise<User[]> => fetch(BASE).then(r => r.json())
 export const createUser = (data: Pick<User, 'name' | 'color'>): Promise<User> =>

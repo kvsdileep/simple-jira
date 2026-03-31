@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react'
-import { Story, Status } from '../types'
+import type { Story, Status } from '../types'
 import { fetchStories, createStory, updateStory, deleteStory } from '../api/stories'
 
 export function useStories() {

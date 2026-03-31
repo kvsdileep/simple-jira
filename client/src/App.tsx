@@ -6,7 +6,7 @@ import Board from './components/Board'
 import StoryPanel from './components/StoryPanel'
 import TeamSetup from './components/TeamSetup'
 import { fetchUsers } from './api/users'
-import { Story } from './types'
+import type { Story } from './types'
 
 export default function App() {
   const { theme, toggle } = useTheme()

@@ -1,5 +1,6 @@
-import { DragDropContext, DropResult } from '@hello-pangea/dnd'
-import { Status, Story } from '../types'
+import { DragDropContext } from '@hello-pangea/dnd'
+import type { DropResult } from '@hello-pangea/dnd'
+import type { Status, Story } from '../types'
 import { useStories } from '../hooks/useStories'
 import KanbanColumn from './KanbanColumn'
 

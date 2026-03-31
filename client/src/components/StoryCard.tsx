@@ -1,4 +1,4 @@
-import { Story } from '../types'
+import type { Story } from '../types'
 import { Draggable } from '@hello-pangea/dnd'
 
 const priorityBorder: Record<string, string> = {

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { X, Trash2 } from 'lucide-react'
-import { Story, Priority, Status } from '../types'
+import type { Story, Priority, Status } from '../types'
 import { useUsers } from '../hooks/useUsers'
 
 interface Props {

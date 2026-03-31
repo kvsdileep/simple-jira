@@ -1,4 +1,4 @@
-import { Story } from '../types'
+import type { Story } from '../types'
 const BASE = '/api/stories'
 export const fetchStories = (): Promise<Story[]> => fetch(BASE).then(r => r.json())
 export const createStory = (data: Partial<Story>): Promise<Story> =>

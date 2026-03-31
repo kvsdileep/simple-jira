@@ -1,5 +1,5 @@
 import { Droppable } from '@hello-pangea/dnd'
-import { Story, Status } from '../types'
+import type { Story, Status } from '../types'
 import StoryCard from './StoryCard'
 
 const columnConfig: Record<Status, { label: string; accent: string }> = {
